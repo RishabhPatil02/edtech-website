@@ -23,5 +23,8 @@
     "nodemailer": "^6.6.3",
     "nodemon": "^2.0.12",
     "razorpay": "^2.0.6"
+  },
+  "overrides": {
+    "node-forge": "1.4.1"
   }
 }
